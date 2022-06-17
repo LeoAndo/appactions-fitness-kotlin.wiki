@@ -7,3 +7,7 @@ https://codelabs.developers.google.com/codelabs/appactions?hl=ja#0
 # Memo2
 
 Android Studio の App Actions Test Tool を使用するには、アプリをアップロードしておく必要があります。
+
+# Memo3
+
+アプリに登録されている App Actions が認識されるようにするには、その情報をなんらかの方法で Google アシスタントに伝える必要があります。開発中は、Android Studio プラグインの「App Actions Test Tool」を使用して情報を伝えます。
